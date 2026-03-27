@@ -1,0 +1,60 @@
+import logo from "@/assets/logo.png";
+
+const Footer = () => (
+  <footer className="bg-black border-t border-white/5 py-24 relative overflow-hidden">
+    <div className="absolute inset-0 mesh-bg opacity-10 -z-10" />
+    <div className="relative z-10 max-w-7xl mx-auto px-4">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-16 md:gap-24">
+        {/* Logo and About */}
+        <div className="md:col-span-1">
+          <img src={logo} alt="Novo Flow" className="h-10 mb-8 brightness-0 invert" />
+          <p className="text-white/40 text-base leading-relaxed font-body font-medium">
+            Sua máquina de performance digital. Escalamos operações com inteligência e processos de elite.
+          </p>
+        </div>
+
+        {/* Navigation */}
+        <div>
+          <h4 className="text-primary font-heading font-black text-[10px] tracking-[0.4em] uppercase mb-10">Navegação</h4>
+          <ul className="space-y-5 text-sm font-body font-bold text-white/50">
+            <li><a href="#fundadores" className="hover:text-primary transition-colors tracking-widest uppercase">FUNDADORES</a></li>
+            <li><a href="/manifesto" className="hover:text-primary transition-colors tracking-widest uppercase">MANIFESTO</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors tracking-widest uppercase">INSTAGRAM</a></li>
+          </ul>
+        </div>
+
+        {/* Programs */}
+        <div>
+          <h4 className="text-primary font-heading font-black text-[10px] tracking-[0.4em] uppercase mb-10">Soluções</h4>
+          <ul className="space-y-5 text-sm font-body font-bold text-white/50">
+            <li className="cursor-default tracking-widest uppercase">Consultoria de Performance</li>
+            <li className="cursor-default tracking-widest uppercase">Implantação Digital</li>
+            <li className="cursor-default tracking-widest uppercase">Gestão de Tráfego</li>
+          </ul>
+        </div>
+
+        {/* Contact */}
+        <div>
+          <h4 className="text-primary font-heading font-black text-[10px] tracking-[0.4em] uppercase mb-10">Fale Conosco</h4>
+          <ul className="space-y-5 text-sm font-body font-bold text-white/50">
+            <li>
+              <a href="https://wa.me/5541984370981" target="_blank" rel="noopener noreferrer" className="text-2xl font-heading font-black text-white hover:text-primary transition-colors tracking-tight">
+                (41) 98437-0981
+              </a>
+            </li>
+            <li className="uppercase tracking-[0.2em] text-[9px] text-white/30 font-black">Curitiba / PR - Brasil</li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="mt-24 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 text-[10px] font-body font-black text-white/20 tracking-[0.3em]">
+        <span className="uppercase">© 2026 NOVO FLOW PERFORMANCE. TODOS OS DIREITOS RESERVADOS.</span>
+        <span className="flex items-center gap-2">
+          FEITO PARA <span className="text-primary">ALTA PERFORMANCE</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+);
+
+export default Footer;

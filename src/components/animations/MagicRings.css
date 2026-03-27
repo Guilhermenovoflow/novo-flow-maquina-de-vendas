@@ -1,0 +1,25 @@
+.magic-rings-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+    /* Let clicks pass through if needed, though the component handles mouse events */
+}
+
+/* To allow the component to capture mouse events, we can make it pointer-events: auto, but then it might block clicks on the timeline cards.
+   We will keep pointer-events: auto on the container so it can track the mouse, but it must be behind the main content.
+   Actually, the component handles window/mount events. If we want it to track mouse across the section, we can let it be pointer-events: auto as long as it's correctly layered with z-index.
+*/
+.magic-rings-container.interactive {
+    pointer-events: auto;
+}
+
+.magic-rings-container canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
